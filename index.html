@@ -555,6 +555,21 @@
       font-weight: 700;
       color: var(--mf-navy);
       letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    /* Frase accanto al nome in alto a sinistra */
+    .mf-nav-tagline {
+      font-family: var(--mf-font-body);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.3;
+      letter-spacing: 0;
+      color: rgba(0, 58, 100, 0.7);
+      padding-left: 14px;
+      border-left: 1px solid rgba(0, 58, 100, 0.2);
     }
 
     .mf-nav-links {
@@ -1163,6 +1178,8 @@
        ============================================================ */
     @media (max-width: 960px) {
       .mf-nav { padding: 0 24px; }
+      .mf-nav-logo { font-size: 17px; gap: 10px; white-space: nowrap; }
+      .mf-nav-tagline { font-size: 10px; padding-left: 10px; }
       .mf-nav-links { display: none; }
       .mf-nav-toggle { display: block; }
 
@@ -1227,7 +1244,7 @@
        NAV
        ============================================================ -->
   <nav class="mf-nav">
-    <div class="mf-nav-logo">Maleducati Finanziari</div>
+    <div class="mf-nav-logo">Maleducati Finanziari<span class="mf-nav-tagline">Educazione finanziaria<br>per la vita reale</span></div>
     <ul class="mf-nav-links">
       <li><a href="#risorse">Risorse Gratuite</a></li>
       <li><a href="#chi-siamo">Chi siamo</a></li>
